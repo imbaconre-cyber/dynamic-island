@@ -61,11 +61,11 @@ class IslandView @JvmOverloads constructor(
 
     fun setState(newState: IslandState, expand: Boolean) {
         state = newState
-        setExpanded(expand)
+        updateExpanded(expand)
         invalidate()
     }
 
-    fun setExpanded(value: Boolean) {
+    fun updateExpanded(value: Boolean) {
         if (expanded == value) return
         expanded = value
         if (value) animator.start() else animator.reverse()

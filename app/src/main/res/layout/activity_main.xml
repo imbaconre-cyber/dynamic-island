@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dynamic Island"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="#5A5A62"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/enableBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="1. Grant permissions" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/startBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Start" />
+
+            <Button
+                android:id="@+id/stopBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Stop" />
+
+            <Button
+                android:id="@+id/testBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Test" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Position &amp; size"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="X offset" android:textSize="13sp" />
+        <SeekBar android:id="@+id/xSeek" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/xValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Y offset" android:textSize="13sp" />
+        <SeekBar android:id="@+id/ySeek" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/yValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Collapsed width" android:textSize="13sp" />
+        <SeekBar android:id="@+id/wSeek" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/wValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Collapsed height" android:textSize="13sp" />
+        <SeekBar android:id="@+id/hSeek" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/hValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Corner radius" android:textSize="13sp" />
+        <SeekBar android:id="@+id/radiusSeek" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/radiusValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Expanded width" android:textSize="13sp" />
+        <SeekBar android:id="@+id/expandedWSeek" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/expandedWValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Expanded height" android:textSize="13sp" />
+        <SeekBar android:id="@+id/expandedHSeek" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/expandedHValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

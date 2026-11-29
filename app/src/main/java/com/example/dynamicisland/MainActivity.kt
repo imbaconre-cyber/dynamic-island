@@ -141,7 +141,7 @@ class MainActivity : Activity() {
     private fun isListenerEnabled(): Boolean {
         val enabled = Settings.Secure.getString(
             contentResolver,
-            Settings.Secure.ENABLED_NOTIFICATION_LISTENERS,
+            "enabled_notification_listeners",
         ).orEmpty()
         val component = "$packageName/${IslandNotificationListener::class.java.name}"
         return enabled.split(':').any { it.trim() == component }

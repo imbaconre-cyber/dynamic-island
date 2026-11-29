@@ -86,8 +86,9 @@ class IslandNotificationListener : NotificationListenerService() {
         if (title.isBlank() && artist.isBlank()) return
 
         val playback = controller.playbackState
-        val progress = if (playback != null && playback.duration > 0) {
-            playback.position.toFloat() / playback.duration.toFloat()
+        val duration = metadata.getLong(MediaMetadata.METADATA_KEY_DURATION)
+        val progress = if (playback != null && duration > 0) {
+            playback.position.toFloat() / duration.toFloat()
         } else {
             -1f
         }
